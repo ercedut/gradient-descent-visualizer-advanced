@@ -850,14 +850,14 @@ This project was developed as an educational tool to bridge the gap between theo
 For questions, suggestions, or collaborations:
 
 - **Author**: Emrullah Erce Dutkan
-- **GitHub**: [github.com/yourusername](https://github.com/yourusername)
-- **Email**: your.email@example.com
+- **GitHub**: [github.com/ercedut](https://github.com/ercedut)
+- **Email**: erceyem@gmail.com
 
 ---
 
 ## Changelog
 
-### Version 1.0.0 (2025-01-27)
+### Version 1.0.0 (2025-11-27)
 
 **Initial Release**
 
