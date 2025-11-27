@@ -1,0 +1,27 @@
+# Advanced Gradient Descent Visualizer
+# Developed by Emrullah Erce Dutkan
+# Python Requirements
+
+# Core numerical computing
+numpy>=1.21.0,<2.0.0
+
+# Visualization
+matplotlib>=3.5.0,<4.0.0
+
+# Optional: Symbolic mathematics for gradient verification
+sympy>=1.10,<2.0.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
+
+# Scientific Python ecosystem
+scipy>=1.7.0,<2.0.0
+
+# Development tools (optional)
+pytest>=7.0.0
+pytest-cov>=3.0.0
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.950
